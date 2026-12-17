@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "exam": "SOA-C03",
+  "guide_version_detected": "Pending first online check",
+  "last_checked_utc": null,
+  "review_required": false,
+  "changed_sources": [],
+  "sources": {},
+  "monitoring": "Not yet activated. Deploy to GitHub Pages and run the first GitHub Actions workflow."
+}
