@@ -20,4 +20,18 @@ function moduleRate(i){const p=state.progress[i];return p?.mastered?100:p?.attem
 function openModule(i){lesson=i;renderLearning()}function presentModule(){const m=MODULES[lesson];if(!m)return;const node=$('lessonContent');node.replaceChildren();const wrap=document.createElement('div');wrap.innerHTML=`<div class="label">Domain ${m.d} · Micro-lesson ${lesson+1}</div><h2 style="margin:10px 0">${m.title}</h2><p class="muted">${m.lead}</p><div class="status">${m.explain}</div><p><a href="${m.url}" target="_blank" rel="noopener noreferrer">Read relevant AWS documentation ↗</a></p><h3 style="margin-top:22px">Knowledge check</h3><p class="muted">${m.q}</p>`;node.append(wrap);const opts=document.createElement('div');m.o.forEach((text,j)=>{const label=document.createElement('label');label.className='choice';const radio=document.createElement('input');radio.type='radio';radio.name='lessonanswer';radio.value=j;const span=document.createElement('span');span.textContent=text;label.append(radio,span);opts.append(label)});node.append(opts);const b=document.createElement('button');b.type='button';b.className='btn';b.textContent='Check understanding';node.append(b);$('lessonFeedback').replaceChildren();b.onclick=()=>{const v=opts.querySelector('input:checked');if(!v){$('lessonFeedback').textContent='Choose an answer before checking.';return}const ok=+v.value===m.a;const p=state.progress[lesson]||{attempts:0,mastered:false};p.attempts++;p.lastAttempt=new Date().toISOString();p.mastered=p.mastered||ok;state.progress[lesson]=p;save();const feedback=document.createElement('div');feedback.className='explain';feedback.innerHTML=`<b class="${ok?'good':'bad'}">${ok?'Correct. Topic mastered.':'Not quite. Review the explanation and retry.'}</b><p>${m.why}</p>`;$('lessonFeedback').replaceChildren(feedback);if(ok){const go=document.createElement('button');go.type='button';go.className='btn secondary';go.textContent='Next recommended lesson →';go.onclick=()=>{const list=order().flatMap(r=>MODULES.map((m,i)=>m.d===r.d?i:-1).filter(x=>x>=0));const remaining=list.filter(i=>!state.progress[i]?.mastered);openModule(remaining[0]??list[0])};$('lessonFeedback').append(go)} // Refresh counts and selected label without destroying feedback.
  const completed=MODULES.filter((m,i)=>state.progress[i]?.mastered).length;$('learningSummary').textContent=`${completed}/${MODULES.length} micro-lessons mastered.`;};}
 async function checkStatus(){const el=$('freshness');if(location.protocol==='file:'){el.textContent='Offline preview. For automatic monitoring, deploy this HTML alongside your existing data/official_status.json GitHub workflow.';return}try{const r=await fetch('./data/official_status.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const v=await r.json();if(!v.last_checked_utc){el.textContent='Monitoring workflow has not completed its first source check.';return}const age=Date.now()-Date.parse(v.last_checked_utc);el.textContent=`Last checked: ${new Date(v.last_checked_utc).toLocaleString()} · Guide: ${v.guide_version_detected}. ${v.review_required?'Official source changes need manual content review.':age>72*3600000?'Checks are overdue; review GitHub Actions.':'No source changes flagged since the approved baseline.'}`;}catch(e){el.textContent='Could not load published AWS source monitor ('+e.message+'). Diagnostic and lessons still work.'}}$('refreshStatus').onclick=checkStatus;checkStatus();renderAll();
-</script></body></html>
+</script>
+ <a href="exam.html"
+   style="
+     display: inline-block;
+     padding: 14px 24px;
+     background: #22b8cf;
+     color: #061827;
+     border-radius: 12px;
+     text-decoration: none;
+     font-weight: bold;
+     margin: 10px 0;
+   ">
+   🎯 Exam Simulation Agent
+</a>
+</body></html>
