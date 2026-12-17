@@ -1,10 +1,92 @@
 {
   "schema": 1,
   "exam": "SOA-C03",
-  "guide_version_detected": "Pending first online check",
-  "last_checked_utc": null,
+  "guide_version_detected": "1.2",
+  "last_checked_utc": "2026-12-17T15:17:09+00:00",
+  "monitoring": "automated source checks, not automatic validation of question correctness",
   "review_required": false,
   "changed_sources": [],
-  "sources": {},
-  "monitoring": "Not yet activated. Deploy to GitHub Pages and run the first GitHub Actions workflow."
+  "sources": {
+    "overview": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.md",
+      "sha256": "73707ba57b435f85d3c7fd84c8fb8f9d3c40bbe92eb855b697679ae9a366b92e",
+      "approved_sha256": "73707ba57b435f85d3c7fd84c8fb8f9d3c40bbe92eb855b697679ae9a366b92e",
+      "review_required": false,
+      "focus_headings": []
+    },
+    "revisions": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/soa-03-revisions.md",
+      "sha256": "1248c952f0858f2372c0b43e0c9119814fe9f9ba951787a1a8c2fe23301bf6f1",
+      "approved_sha256": "1248c952f0858f2372c0b43e0c9119814fe9f9ba951787a1a8c2fe23301bf6f1",
+      "review_required": false,
+      "focus_headings": []
+    },
+    "monitoring": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03-domain1.md",
+      "sha256": "d4affb8c6d04380fba184f8772574c939f6297b9730ca5ffc4d8cc2fe01e8a3c",
+      "approved_sha256": "d4affb8c6d04380fba184f8772574c939f6297b9730ca5ffc4d8cc2fe01e8a3c",
+      "review_required": false,
+      "focus_headings": [
+        "Task 1.1: Implement metrics, alarms, and filters by using AWS monitoring and logging services.",
+        "Task 1.2: Identify and remediate issues by using monitoring and availability metrics.",
+        "Task 1.3: Implement performance optimization strategies for compute, storage, and database resources."
+      ]
+    },
+    "reliability": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03-domain2.md",
+      "sha256": "49b1083906822496daf209323a12af8103104491974e70fe79263e9de4c99ed0",
+      "approved_sha256": "49b1083906822496daf209323a12af8103104491974e70fe79263e9de4c99ed0",
+      "review_required": false,
+      "focus_headings": [
+        "Task 2.1: Implement scalability and elasticity.",
+        "Task 2.2: Implement highly available and resilient environments.",
+        "Task 2.3: Implement backup and restore strategies."
+      ]
+    },
+    "deployment": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03-domain3.md",
+      "sha256": "6b86516efe72b152bd3bf9df0a8c5d893de69a01bfb12e67fdbc0e464f0797f6",
+      "approved_sha256": "6b86516efe72b152bd3bf9df0a8c5d893de69a01bfb12e67fdbc0e464f0797f6",
+      "review_required": false,
+      "focus_headings": [
+        "Task 3.1: Provision and maintain cloud resources.",
+        "Task 3.2: Automate the management of existing resources."
+      ]
+    },
+    "security": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03-domain4.md",
+      "sha256": "114422378c817f2d5fc7172302fd350bbe875f317a1a2c66f173f1ef00be6e66",
+      "approved_sha256": "114422378c817f2d5fc7172302fd350bbe875f317a1a2c66f173f1ef00be6e66",
+      "review_required": false,
+      "focus_headings": [
+        "Task 4.1: Implement and manage security and compliance tools and policies.",
+        "Task 4.2: Implement strategies to protect data and infrastructure."
+      ]
+    },
+    "networking": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03-domain5.md",
+      "sha256": "41ef7c110d16a71601c1fd6aafff4809114ca8749a27373c6d0cb28e19c99c65",
+      "approved_sha256": "41ef7c110d16a71601c1fd6aafff4809114ca8749a27373c6d0cb28e19c99c65",
+      "review_required": false,
+      "focus_headings": [
+        "Task 5.1: Implement and optimize networking features and connectivity.",
+        "Task 5.2: Configure domains, DNS services, and content delivery.",
+        "Task 5.3: Troubleshoot network connectivity issues."
+      ]
+    },
+    "in_scope_services": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/soa-03-in-scope-services.md",
+      "sha256": "f04c8c18027df5d271bdc6aa831c140a979a398edc7f9b704c91792ef2e0c4ba",
+      "approved_sha256": "f04c8c18027df5d271bdc6aa831c140a979a398edc7f9b704c91792ef2e0c4ba",
+      "review_required": false,
+      "focus_headings": []
+    },
+    "out_of_scope_services": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/soa-03-out-of-scope-services.md",
+      "sha256": "2af13d814836e8720db2279b637d79a30d4d05a41e2a4adddbdd99129c98cfff",
+      "approved_sha256": "2af13d814836e8720db2279b637d79a30d4d05a41e2a4adddbdd99129c98cfff",
+      "review_required": false,
+      "focus_headings": []
+    }
+  }
 }
