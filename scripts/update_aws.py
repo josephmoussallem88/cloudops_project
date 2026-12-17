@@ -34,7 +34,7 @@ def get_text(label, name, fixture):
             if len(raw) > 700_000:
                 raise RuntimeError(f'{label}: source exceeds size limit')
             text = raw.decode('utf-8')
-    if len(text) < 150 or 'CloudOps' not in text and label in ('overview', 'revisions'):
+    if len(text) < 150 or (label == 'overview' and 'CloudOps' not in text):
         raise RuntimeError(f'{label}: source invalid or unexpectedly short')
     return text
 
