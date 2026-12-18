@@ -1,0 +1,16 @@
+{
+  "questions": 216,
+  "unique_ids": 216,
+  "domain_counts": {
+    "1": 47,
+    "2": 47,
+    "3": 47,
+    "4": 35,
+    "5": 40
+  },
+  "single_answer": 197,
+  "multiple_answer": 19,
+  "structural_flags": 0,
+  "technical_answers_verified": 0,
+  "status": "Automated structural audit complete; semantic/technical review of each question not complete."
+}
